@@ -80,11 +80,11 @@ _Latest releases:_
 
 _Recent upstream contributions:_
 
-- 🔀 2026-11-22 · [docs(flutter): document the published flutter package 0.12.0](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pull/203) → `qrcode-ai-com/qrcode-barcode-scanner-rust`
-- 🔀 2026-11-22 · [chore(release): list the go and php packages at v0.12.0](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pull/200) → `qrcode-ai-com/qrcode-barcode-scanner-rust`
-- 🔀 2026-11-22 · [feat(swift): pin the swift package to the published engine v0.12.0](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pull/201) → `qrcode-ai-com/qrcode-barcode-scanner-rust`
-- 🔀 2026-11-22 · [chore(stage): engine fc7a18a401](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-php/pull/8) → `qrcode-ai-com/qrcode-barcode-scanner-php`
-- 🔀 2026-11-22 · [chore(stage): engine fc7a18a401](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-go/pull/8) → `qrcode-ai-com/qrcode-barcode-scanner-go`
+- 🔀 2026-11-30 · [feat(spec): the trace records the tool calls a harness seat reported](https://github.com/nika-open/nika-spec/pull/433) → `nika-open/nika-spec`
+- 🔀 2026-11-30 · [ci: drop the forward-compat api diff that compared nothing](https://github.com/nika-open/nika/pull/1982) → `nika-open/nika`
+- 🔀 2026-11-30 · [test: five timing tests hold on a loaded machine](https://github.com/nika-open/nika/pull/1981) → `nika-open/nika`
+- 🔀 2026-11-29 · [fix(nika-harness): a seat session stops cleanly and leaves nothing running](https://github.com/nika-open/nika/pull/1980) → `nika-open/nika`
+- 🔀 2026-11-29 · [chore(deps): record the curve25519-dalek avx-512 advisory](https://github.com/nika-open/nika/pull/1956) → `nika-open/nika`
 <!-- ACTIVITY:END -->
 
 ---
@@ -94,5 +94,5 @@ _Recent upstream contributions:_
 <sub>🦋 This profile is a projection: identity lives in one YAML file, rendered deterministically, audited by [`nika check`](https://nika.sh), refreshed weekly by CI. *Intent as Code, applied to myself.*</sub>
 
 <!-- UPDATED:START -->
-<sub><em>Last refreshed: 2026-11-23 06:38 UTC</em></sub>
+<sub><em>Last refreshed: 2026-11-30 06:39 UTC</em></sub>
 <!-- UPDATED:END -->
