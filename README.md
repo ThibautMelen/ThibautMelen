@@ -80,11 +80,11 @@ _Latest releases:_
 
 _Recent upstream contributions:_
 
-- 🔀 2026-11-30 · [feat(spec): the trace records the tool calls a harness seat reported](https://github.com/nika-open/nika-spec/pull/433) → `nika-open/nika-spec`
-- 🔀 2026-11-30 · [ci: drop the forward-compat api diff that compared nothing](https://github.com/nika-open/nika/pull/1982) → `nika-open/nika`
-- 🔀 2026-11-30 · [test: five timing tests hold on a loaded machine](https://github.com/nika-open/nika/pull/1981) → `nika-open/nika`
-- 🔀 2026-11-29 · [fix(nika-harness): a seat session stops cleanly and leaves nothing running](https://github.com/nika-open/nika/pull/1980) → `nika-open/nika`
-- 🔀 2026-11-29 · [chore(deps): record the curve25519-dalek avx-512 advisory](https://github.com/nika-open/nika/pull/1956) → `nika-open/nika`
+- 🔀 2026-12-07 · [feat(nika-builtin): hold judged reads to a standing consent record](https://github.com/nika-open/nika/pull/2134) → `nika-open/nika`
+- 🔀 2026-12-07 · [fix(nika-harness): a turn the ACP agent reports failed is no reply](https://github.com/nika-open/nika/pull/2133) → `nika-open/nika`
+- 🔀 2026-12-07 · [feat(spec): a run stops on a changed world, cause world_changed](https://github.com/nika-open/nika-spec/pull/472) → `nika-open/nika-spec`
+- 🔀 2026-12-07 · [fix(nika-cli): nika session has a help page, and a scalar invoke is taught with its args](https://github.com/nika-open/nika/pull/2132) → `nika-open/nika`
+- 🔀 2026-12-07 · [chore(hooks): the estate refusal holds in CI, and the hook fails closed](https://github.com/nika-open/nika/pull/2131) → `nika-open/nika`
 <!-- ACTIVITY:END -->
 
 ---
@@ -94,5 +94,5 @@ _Recent upstream contributions:_
 <sub>🦋 This profile is a projection: identity lives in one YAML file, rendered deterministically, audited by [`nika check`](https://nika.sh), refreshed weekly by CI. *Intent as Code, applied to myself.*</sub>
 
 <!-- UPDATED:START -->
-<sub><em>Last refreshed: 2026-11-30 06:39 UTC</em></sub>
+<sub><em>Last refreshed: 2026-12-07 06:39 UTC</em></sub>
 <!-- UPDATED:END -->
