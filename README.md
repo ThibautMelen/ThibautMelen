@@ -80,11 +80,11 @@ _Latest releases:_
 
 _Recent upstream contributions:_
 
-- 🔀 2026-12-07 · [feat(nika-builtin): hold judged reads to a standing consent record](https://github.com/nika-open/nika/pull/2134) → `nika-open/nika`
-- 🔀 2026-12-07 · [fix(nika-harness): a turn the ACP agent reports failed is no reply](https://github.com/nika-open/nika/pull/2133) → `nika-open/nika`
-- 🔀 2026-12-07 · [feat(spec): a run stops on a changed world, cause world_changed](https://github.com/nika-open/nika-spec/pull/472) → `nika-open/nika-spec`
-- 🔀 2026-12-07 · [fix(nika-cli): nika session has a help page, and a scalar invoke is taught with its args](https://github.com/nika-open/nika/pull/2132) → `nika-open/nika`
-- 🔀 2026-12-07 · [chore(hooks): the estate refusal holds in CI, and the hook fails closed](https://github.com/nika-open/nika/pull/2131) → `nika-open/nika`
+- 🔀 2026-12-14 · [fix: a gate's operator and a call to the mock are named right](https://github.com/nika-open/nika/pull/2317) → `nika-open/nika`
+- 🔀 2026-12-14 · [docs(nika-cap): the spec names the property tests that exist](https://github.com/nika-open/nika/pull/2316) → `nika-open/nika`
+- 🔀 2026-12-14 · [feat: check judges known for_each items, a fan paces and bounds itself, exec names its exits](https://github.com/nika-open/nika/pull/2315) → `nika-open/nika`
+- 🔀 2026-12-14 · [feat: nika test cases keep their inputs and expectations, the catalogue says what builtins return](https://github.com/nika-open/nika/pull/2311) → `nika-open/nika`
+- 🔀 2026-12-14 · [fix(chart): judge the vega file at run as out is judged](https://github.com/nika-open/nika/pull/2314) → `nika-open/nika`
 <!-- ACTIVITY:END -->
 
 ---
@@ -94,5 +94,5 @@ _Recent upstream contributions:_
 <sub>🦋 This profile is a projection: identity lives in one YAML file, rendered deterministically, audited by [`nika check`](https://nika.sh), refreshed weekly by CI. *Intent as Code, applied to myself.*</sub>
 
 <!-- UPDATED:START -->
-<sub><em>Last refreshed: 2026-12-07 06:39 UTC</em></sub>
+<sub><em>Last refreshed: 2026-12-14 06:45 UTC</em></sub>
 <!-- UPDATED:END -->
